@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-jr7vdwrpgq-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/project-e0035111-0ffb-4581-a8c-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-1edf24",
+    "chat_replies": 3,
+    "instance": "67e65557",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " ha, which Aubolo.\n\nANGONUurE:\nNo, here liques of thine is a day retiall,\nOr you",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "07c17a14",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
